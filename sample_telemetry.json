@@ -1,0 +1,9 @@
+{
+  "collected_utc": "2030-04-15T12:00:00Z",
+  "backup": {
+    "snapshot": {"observed_utc": "2030-04-15T10:00:00Z", "result": "PASS"},
+    "integrity": {"observed_utc": "2030-04-14T12:00:00Z", "result": "PASS"},
+    "restore": {"observed_utc": "2030-04-07T12:00:00Z", "result": "PASS"}
+  },
+  "storage": {"workspace": 83, "archive": 94, "empty-fixture": 0, "unreported": null}
+}

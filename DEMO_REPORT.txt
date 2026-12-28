@@ -1,0 +1,20 @@
+INFRASTRUCTURE EVIDENCE REVIEW | SYNTHETIC DEMO
+As of: 2030-04-15T12:15:00Z
+Collected: 2030-04-15T12:00:00Z
+Freshness: CURRENT (15.0m old; limit 45m)
+
+BACKUP EVIDENCE (independent checks)
+  snapshot   VERIFIED   2.2h old; maximum 24h
+  integrity  VERIFIED   24.2h old; maximum 48h
+  restore    UNKNOWN    PASS evidence expired (192.2h old)
+
+STORAGE CAPACITY (observed percentage used)
+  'archive'            CRITICAL   94% used
+  'empty-fixture'      NORMAL     0% used
+  'unreported'         UNKNOWN    missing or invalid observed percentage
+  'workspace'          WARNING    83% used
+
+REVIEW
+  ACTION REQUIRED: inspect critical or failed evidence.
+  WARNING: review capacity before it becomes critical.
+  INCOMPLETE: obtain fresh, missing, or valid evidence.
